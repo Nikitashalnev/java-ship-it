@@ -1,3 +1,7 @@
+package ru.shipit.model;
+
+import ru.shipit.tracking.Trackable;
+
 public class ValuableLetter implements Trackable {
     private final String recipient;
 
